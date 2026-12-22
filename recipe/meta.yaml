@@ -3,14 +3,14 @@
 
 package:
   name: r-bactdating
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/xavierdidelot/BactDating/archive/refs/tags/v1.1.tar.gz
   sha256: 838a26221b9c6cd71b51cd3535285fbce3b9ee04612c80fa5df75812506d49f2
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
